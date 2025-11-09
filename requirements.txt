@@ -1,0 +1,7 @@
+pdfplumber
+camelot-py
+httpx
+pydantic
+pytest
+argparse
+tqdm
